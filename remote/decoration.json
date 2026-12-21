@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "revision": "20261221-1",
+  "image": "assets/decoration.webp",
+  "startDate": "2026-12-21",
+  "endDate": "2026-12-25",
+  "scale": 0.5,
+  "offsetX": 0.34,
+  "offsetY": -0.405,
+  "rotation": 22
+}
