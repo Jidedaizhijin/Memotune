@@ -19,6 +19,8 @@
 <p align="center">
   <a href="https://github.com/Jidedaizhijin/Memotune/releases/latest"><b>下载 / Download</b></a>
   &nbsp; · &nbsp;
+  <a href="https://github.com/Jidedaizhijin/Memotune/releases">更新日志 / Release notes</a>
+  &nbsp; · &nbsp;
   <a href="#中文">中文</a>
   &nbsp; · &nbsp;
   <a href="#english">English</a>
@@ -35,179 +37,103 @@
 
 ## 中文
 
-Memotune（记得听歌）是一款以本地音乐为核心的 Android 音乐播放器，致力于提供轻量、自然且连贯的音乐体验。
+从「最近播放」接着听上次的歌。左右滑动迷你播放栏切歌，上滑展开播放页，跟着歌词一起唱。
 
-从最近播放接着听上次的歌，左右滑动迷你播放栏切换歌曲，上滑展开播放页。封面、歌词、壁纸与动态色彩自然地融入同一个界面。
-
-无需注册账号，也无需配置任何在线服务，即可享受本地音乐。
+**听本地音乐无需注册。** WebDAV、在线音乐和 AI 陪伴都可以按需开启。
 
 ### 下载与安装
 
-支持 Android 8.0 及以上版本。
+支持 **Android 8.0 及以上版本**。打开[最新正式版](https://github.com/Jidedaizhijin/Memotune/releases/latest)，在 **Assets** 中下载并安装 APK。首次打开时，可以允许访问本地音频，也可以在设置中单独指定音乐文件夹。
 
-前往 [Releases](https://github.com/Jidedaizhijin/Memotune/releases)，在 Assets 中下载对应的 APK 文件。
+以后可以在「设置 → 关于 Memotune → 检查更新」中查看新版本。
 
-首次启动时，允许访问本地音频文件即可开始使用。
+### 一个歌单，四种来源
 
-### 1.1.0 Preview
+手机里的歌、WebDAV 上的无损音轨、网易云音乐和 QQ 音乐里喜欢的歌，都可以放进同一个自建歌单。你可以给歌单取名、换封面，再把常听的歌单排到前面。
 
-> 一个歌单，四种来源。
+| 音乐来源 | 从哪里开始 |
+| --- | --- |
+| 本地音乐 | 在「设置 → 音乐库 → 音乐来源」选择系统音乐库、指定文件夹或混合扫描。混合扫描时，同一个文件只显示一次。 |
+| WebDAV | 在「设置 → 云端」连接自己的服务器，按文件夹浏览和播放。封面和歌词直接从服务器上的同名文件或音频内嵌信息读取。 |
+| 网易云音乐、QQ 音乐 | 在「设置 → 实验室 → 在线搜索」开启在线功能。可以搜索和播放歌曲，扫码登录后还能查看自己的平台歌单。 |
 
-1.1.0 正在探索统一的音乐管理与播放体验，将本地音乐、WebDAV、网易云音乐与 QQ 音乐整合至同一个音乐库，同时保留轻量、本地优先的设计理念。
+点歌单页左侧的来源图标或头像，可在本地、网易云音乐和 QQ 音乐之间切换。搜索页会分别记住各个来源的搜索结果和滚动位置。
 
-- **统一歌单**：将不同来源的歌曲加入同一个自建歌单。
-- **音乐来源切换**：点击蝴蝶图标或个人头像，在本地、网易云音乐与 QQ 音乐之间切换。
-- **账号状态**：通过头像亮度及 N / Q 标识直观区分音乐平台与登录状态。
-- **在线音乐**：支持在线搜索、歌曲封面、歌词及个人歌单读取。
-- **歌单管理**：支持自定义歌单名称、封面与排列顺序。
-- **最近播放**：持续记录播放历史，在当前使用过程中保持轮播卡片稳定，重新启动应用后更新。
-- **液态玻璃**：顶部导航与迷你播放栏采用液态玻璃效果，让壁纸与界面自然融合。
-- **AI 陪伴**：通过歌曲菜单按需调用已配置的 AI 服务，为正在播放的音乐写一句话。
-
-在线音乐功能可在「设置 → 实验室」中开启。
-
-目前网易云音乐的登录、歌单读取与播放已完成阶段性验证，QQ 音乐仍在完善中。
-
-第三方平台歌单为只读模式，收藏操作仅影响 MemoTune 本地收藏。歌曲播放权限取决于对应平台及登录账号。
-
-预览版与正式版可以同时安装，收藏、歌单、播放历史及设置各自独立。
+> 在线音乐是实验性功能，默认关闭。平台歌单只读，点爱心只会更新 Memotune 本地收藏。可播放的歌曲和音质取决于平台服务与账号权限。
 
 ### 音乐库与播放
 
-- 支持系统媒体库扫描、深度扫描及指定文件夹扫描。
-- 支持 MP3、FLAC、MP4 等常见媒体格式。
-- 支持歌曲排序、多选、收藏、隐藏与自建歌单。
-- 支持播放队列管理及播放模式记忆。
-- 支持顺序播放、列表循环、单曲循环与随机播放。
-- 恢复上次播放的歌曲及播放进度。
-- 切歌与暂停时的音量平滑过渡。
-- 后台播放、定时关闭及系统媒体控件。
-- 支持蓝牙耳机与车载媒体控制。
-- 连接个人 WebDAV 服务器，按文件夹浏览并播放音乐。
+- 支持 MP3、FLAC、MP4 等常见格式。指定文件夹扫描会包含子目录，也能找到系统音乐库未收录的短音频。
+- 按需排序、多选、收藏或隐藏歌曲。隐藏会保留原文件，删除本地音频需要另行确认。
+- 从最近播放卡片快速回听，点卡片下方的圆点查看播放历史。
+- 管理播放队列，在顺序播放、列表循环、单曲循环和随机播放之间切换。重新打开时可恢复上次的歌曲、进度和播放模式。
+- 切歌和暂停时音量平滑过渡。支持后台播放、定时关闭、系统媒体控件、蓝牙耳机和车载控制。
 
-### 歌词体验
+### 歌词与封面
 
-- 自动读取内嵌歌词及同名 LRC 文件。
-- 支持在线歌词搜索与手动导入。
-- 支持 TTML、双语歌词及逐字高亮。
-- 流动式歌词布局与平滑滚动动画。
-- 横屏模式下，封面与歌词并排显示。
-- 支持桌面悬浮歌词及系统媒体控件歌词。
-- 支持将歌词写入兼容的音频文件。
+- 自动读取本地音频的内嵌歌词和同名 LRC、TTML 文件。例如，把 `星空.lrc` 和 `星空.flac` 放在同一文件夹即可。支持双语歌词和逐字高亮，具体取决于歌词文件的内容。
+- 横屏时并排显示封面和歌词，也可以在桌面悬浮窗或系统媒体控件中查看歌词。
+- 自定义首页壁纸和单曲封面，也可以用动图或视频作为动态封面。播放页会根据专辑封面取色。
+- 支持浅色和深色主题。顶部导航和迷你播放栏采用液态玻璃效果，可透出壁纸。
 
-部分系统歌词显示效果因设备及系统版本而异。
+系统歌词、动态封面和液态玻璃的显示效果因设备和 Android 版本而异。
 
-### 界面与个性化
+### AI 陪伴
 
-- 液态玻璃顶部导航与迷你播放栏。
-- 根据专辑封面动态提取界面色彩。
-- 支持自定义首页壁纸及歌曲封面。
-- 支持内嵌或同名动图、视频作为动态封面。
-- 支持日间模式与夜间模式。
-- 柔和的页面过渡、弹性滚动及边缘渐隐效果。
-- 左右滑动迷你播放栏切歌，上滑展开播放页。
-- 统一的歌单布局、弹窗与操作菜单。
-
-液态玻璃及部分视觉效果可能因 Android 版本和设备性能而有所不同。
-
-### AI 与在线服务
-
-AI、WebDAV 和在线音乐均为可选功能。
-
-用户可以配置自己的 AI 服务，也可以关闭在线功能，将 MemoTune 作为一个纯粹的本地音乐播放器使用。
-
-本地音乐播放无需注册 Memotune 账号。
+在「设置 → AI 助手」配置自己的 AI 服务后，打开歌曲菜单，点「AI 陪伴」，让 AI 为这首歌写一句话。
 
 ---
 
 ## English
 
-MemoTune is a lightweight, local-first music player for Android, designed to provide a natural and seamless listening experience.
+Pick up where you left off in Recently Played. Swipe left or right on the mini player to change tracks, or swipe up to open Now Playing and follow the lyrics.
 
-Pick up where you left off in Recently Played. Swipe left or right on the mini player to change tracks, or swipe up to open Now Playing. Album artwork, lyrics, wallpapers and dynamic colors come together in a unified interface.
+**Local playback requires no account.** WebDAV, online music and the AI companion are optional.
 
-Enjoy your local music without creating an account or configuring any online services.
+### Download and install
 
-### Download & Installation
+Memotune runs on **Android 8.0 or later**. Download the APK from **Assets** on the [latest release page](https://github.com/Jidedaizhijin/Memotune/releases/latest) and install it. Grant access to audio files on first launch, or select individual music folders in Settings.
 
-Requires Android 8.0 or later.
+To check for a newer version, go to **Settings → About Memotune → Check for Updates**.
 
-Visit [Releases](https://github.com/Jidedaizhijin/Memotune/releases) and download the appropriate APK from Assets.
+### One playlist, four sources
 
-Grant access to local audio files on first launch to start building your music library.
+Mix songs from your phone, lossless tracks from your WebDAV server and favorites from NetEase Cloud Music and QQ Music in one playlist. Give it a name, choose a cover and move the playlists you listen to most to the top.
 
-### 1.1.0 Preview
+| Source | Getting started |
+| --- | --- |
+| Local music | Go to **Settings → Library → Music sources**. Choose the system music library, selected folders or a combined scan. A combined scan lists each file once. |
+| WebDAV | Connect your server under **Settings → Cloud** to browse folders and stream music. Memotune reads artwork and lyrics from matching files on your server or from the tracks themselves. |
+| NetEase Cloud Music and QQ Music | Turn on **Settings → Experimental Lab → Online Search** to search for and play tracks. Sign in with a QR code to browse your personal playlists. |
 
-> One playlist, four sources.
+Tap the source icon or your profile picture on the Playlists tab to switch between local music, NetEase Cloud Music and QQ Music. In Search, each source keeps its results and scroll position as you switch.
 
-Version 1.1.0 explores a unified music experience, bringing together local music, WebDAV, NetEase Cloud Music and QQ Music while maintaining MemoTune's lightweight, local-first approach.
+> Online music is experimental and off by default. Playlists on these services are read-only. Tapping the heart updates only your local Memotune favorites. Track availability and audio quality depend on the service and your account permissions.
 
-- **Unified playlists:** Combine tracks from different sources in a single custom playlist.
-- **Source switching:** Tap the butterfly icon or your profile picture to switch between local music, NetEase Cloud Music and QQ Music.
-- **Account status:** Profile brightness and N / Q badges indicate the selected service and sign-in status.
-- **Online music:** Search for tracks, artwork and lyrics, and access personal playlists.
-- **Playlist management:** Customize playlist names, covers and order.
-- **Recently played:** Listening history is recorded continuously, while carousel selections remain stable during use and refresh when the app is relaunched.
-- **Liquid glass:** The top navigation and mini player blend naturally with your wallpaper through translucent glass effects.
-- **AI companion:** Ask your configured AI service to write a short note about the current track from the track menu.
+### Library and playback
 
-Online music features can be enabled in Settings → Labs.
+- Play MP3, FLAC, MP4 and other common formats. Folder scans include subfolders and can find short tracks that Android hasn't indexed.
+- Sort tracks, select multiple songs, add favorites or hide tracks. Hiding a track keeps the file on your device. Deleting a local audio file requires separate confirmation.
+- Tap a Recently Played card to listen again, or tap the dots below the cards to see your listening history.
+- Manage the queue and switch between sequential playback, repeat all, repeat one and shuffle. Memotune remembers your last track, position and playback mode.
+- Enjoy smooth volume transitions when skipping or pausing, background playback and a sleep timer. Control playback from Android, Bluetooth headphones or your car.
 
-NetEase Cloud Music sign-in, playlist access and playback have undergone initial testing. QQ Music integration is still under development.
+### Lyrics and artwork
 
-Third-party playlists are read-only. Favorite actions affect only your local MemoTune favorites. Playback availability depends on each music service and your account permissions.
+- Memotune reads embedded lyrics and matching LRC or TTML files. For example, place `Starlight.lrc` next to `Starlight.flac`. Translations and word-by-word highlighting are available when the lyrics include the relevant data.
+- View artwork and lyrics side by side in landscape, or follow along in a floating window or Android media controls.
+- Set a home screen wallpaper, customize individual track covers or use animations and videos as artwork. Now Playing takes its colors from the cover.
+- Choose a light or dark theme. The liquid glass navigation bar and mini player let your wallpaper show through.
 
-The preview and stable versions can be installed side by side, with independent favorites, playlists, listening history and settings.
+Support for system lyrics, animated artwork and liquid glass varies by device and Android version.
 
-### Library & Playback
+### AI companion
 
-- Scan audio through the system media library, deep scanning or selected folders.
-- Support common media formats including MP3, FLAC and MP4.
-- Organize tracks with sorting, multi-selection, favorites, hidden tracks and custom playlists.
-- Manage the playback queue and retain preferred playback modes.
-- Sequential playback, repeat all, repeat one and shuffle.
-- Restore the last track and playback position.
-- Smooth volume transitions when skipping or pausing.
-- Background playback, sleep timer and Android media controls.
-- Bluetooth headphones and in-car media controls.
-- Browse and stream music directly from your own WebDAV server.
-
-### Lyrics
-
-- Automatically read embedded lyrics and matching LRC files.
-- Online lyrics search and manual import.
-- TTML, synchronized bilingual lyrics and word-level highlighting.
-- Flowing lyrics with smooth scrolling animations.
-- Side-by-side artwork and lyrics in landscape mode.
-- Floating lyrics and lyrics in Android media controls.
-- Write lyrics into compatible audio files.
-
-System-level lyrics support varies by device and Android version.
-
-### Design & Personalization
-
-- Liquid glass navigation and mini player.
-- Dynamic interface colors extracted from album artwork.
-- Custom home screen wallpapers and cover art.
-- Animated artwork from embedded or matching animation and video files.
-- Light and dark modes.
-- Smooth page transitions, elastic scrolling and edge fading.
-- Swipe the mini player to change tracks or open Now Playing.
-- Consistent playlist layouts, dialogs and menus.
-
-Liquid glass and certain visual effects may vary depending on the Android version and device capabilities.
-
-### AI & Online Services
-
-AI, WebDAV and online music services are optional.
-
-Configure your own AI provider, or disable online features and enjoy MemoTune as a purely local music player.
-
-No MemoTune account is required for local playback.
+Configure your AI provider in **Settings → AI Assistant**, then choose **AI companion** from a track's menu to generate a short note about the song.
 
 ---
 
-## Development
+## 开发 · Development
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
@@ -217,46 +143,44 @@ No MemoTune account is required for local playback.
 
 | 模块 · Component | 技术 · Technology |
 | :--- | :--- |
-| 应用代码 · App code | Kotlin |
+| 应用代码 · App code | Kotlin · Java |
 | 用户界面 · UI | Jetpack Compose · Material 3 |
 | 音频播放 · Playback | AndroidX Media3 · ExoPlayer |
 | 系统控制 · System integration | MediaSession · Android Foreground Service |
 | 云端音乐库 · Remote library | WebDAV |
 | 网络通信 · Networking | OkHttp |
-| Android SDK | minSdk 26 · targetSdk 36 · compileSdk 37 |
+| 最低系统版本 · Minimum Android version | Android 8.0 (API 26) |
 
-本仓库保留的是早期源码。上表对应 1.1.0 预览版的技术配置。最新已发布版本及安装包请参阅 Releases。
+本仓库保留的是早期源码，功能可能与当前发行版有所不同。最新安装包和历次更新说明见 [Releases](https://github.com/Jidedaizhijin/Memotune/releases)。
 
-This repository contains an earlier source snapshot. The table above describes the 1.1.0 preview. Visit Releases for published versions and APK files.
+This repository contains an earlier source snapshot. Features may differ from the current release. See [Releases](https://github.com/Jidedaizhijin/Memotune/releases) for APKs and release notes.
 
-## Acknowledgements · 鸣谢
+## 鸣谢 · Acknowledgements
 
-感谢以下项目及开发者为 MemoTune 的开发提供灵感与技术参考。
+感谢以下项目及开发者为 Memotune 的开发提供灵感与技术参考。
 
 Special thanks to the following projects and developers for their inspiration and technical references.
 
 | 项目 · Project | 鸣谢 · Contribution |
 | :--- | :--- |
-| 简音 · @谦谦TWT | 在线音乐功能参考 · Online music integration |
+| [简音](https://github.com/qianqianhhh2/jianyin) · @谦谦TWT | 在线音乐功能参考 · Online music integration |
 | [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) | 液态玻璃效果 · Liquid glass effects |
 | [Olbyine Music](https://github.com/Huliang2597/olbyine-music) | 在线音乐与播放会话参考 · Online music and playback sessions |
-| CurrentMusicX | 多平台音乐服务参考 · Multi-platform music integration |
+| [CurrentMusicX](https://github.com/bileizhen/CurrentMusicX) | 多平台音乐服务参考 · Multi-platform music integration |
 | [NeteaseCloudMusicApi](https://github.com/Binaryify/NeteaseCloudMusicApi) | 网易云音乐接口参考 · NetEase Cloud Music API |
 | [NeteaseCloudMusicApi Enhanced](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced) | 网易云音乐接口增强实现参考 · Enhanced API implementation |
 
-第三方依赖及其开源许可可在应用内的「关于 → 开源许可」中查看。
+第三方依赖及其开源许可可在应用内的「关于 Memotune → 开源许可」中查看。
 
-Third-party dependencies and their open-source licenses are available in the app under About → Open-source licenses.
+Third-party dependencies and their open-source licenses are available in the app under **About Memotune → Licenses**.
 
-## Feedback · 问题反馈
+## 反馈 · Feedback
 
-如果你在使用过程中遇到问题，或有任何功能建议，欢迎通过 [GitHub Issues](https://github.com/Jidedaizhijin/Memotune/issues) 提交反馈。
+[官方网站 / Website](https://memotune.app/) · [GitHub Issues](https://github.com/Jidedaizhijin/Memotune/issues)
 
-Bug reports and feature suggestions are welcome through GitHub Issues.
+欢迎提交问题和功能建议。反馈问题时，请附上应用版本、设备型号、Android 版本和复现步骤。
 
-提交问题时，建议附上应用版本、设备型号、Android 版本及问题复现步骤。
-
-When reporting an issue, please include the app version, device model, Android version and steps to reproduce.
+Bug reports and feature requests are welcome. For bugs, please include the app version, device model, Android version and steps to reproduce.
 
 ---
 
